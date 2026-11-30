@@ -1,12 +1,12 @@
-[23:02:27] [INIT] KubeJS 2001.6.5-build.26; MC 2001 forge
-[23:02:27] [INIT] Loaded plugins:
-[23:02:27] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgePlugin
-[23:02:27] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgeClientPlugin
-[23:02:27] [INIT] - pie.ilikepiefoo.kubejsoffline.OfflinePlugin
-[23:02:27] [INIT] - com.blakebr0.cucumber.compat.kubejs.CucumberKubeJSPlugin
-[23:02:27] [INIT] - pie.ilikepiefoo.AdditionsPlugin
-[23:02:27] [INIT] - pie.ilikepiefoo.compat.jei.JEIKubeJSPlugin
-[23:02:27] [INFO] example.js#5: Hello, World! (Loaded client scripts)
-[23:02:27] [INFO] Loaded script client_scripts:example.js in 0.002 s
-[23:02:27] [INFO] Loaded 1/1 KubeJS client scripts in 0.021 s with 0 errors and 0 warnings
-[23:02:32] [INFO] Client resource reload complete!
+[21:56:47] [INIT] KubeJS 2001.6.5-build.26; MC 2001 forge
+[21:56:47] [INIT] Loaded plugins:
+[21:56:47] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgePlugin
+[21:56:47] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgeClientPlugin
+[21:56:47] [INIT] - pie.ilikepiefoo.kubejsoffline.OfflinePlugin
+[21:56:47] [INIT] - com.blakebr0.cucumber.compat.kubejs.CucumberKubeJSPlugin
+[21:56:47] [INIT] - pie.ilikepiefoo.AdditionsPlugin
+[21:56:47] [INIT] - pie.ilikepiefoo.compat.jei.JEIKubeJSPlugin
+[21:56:47] [INFO] example.js#5: Hello, World! (Loaded client scripts)
+[21:56:47] [INFO] Loaded script client_scripts:example.js in 0.002 s
+[21:56:47] [INFO] Loaded 1/1 KubeJS client scripts in 0.021 s with 0 errors and 0 warnings
+[21:56:48] [INFO] Client resource reload complete!

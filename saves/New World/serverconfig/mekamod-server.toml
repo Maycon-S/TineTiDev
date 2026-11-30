@@ -1,0 +1,214 @@
+
+#Tool stats. Changes apply as soon as the file is saved.
+#Durability changes do not shrink the damage already on an existing item.
+[tools]
+
+	[tools.sword]
+		#Total uses before the tool breaks.
+		#Range: > 1
+		durability = 3000
+		#How fast it breaks the blocks it is meant for.
+		#Range: 0.0 ~ 10000.0
+		mining_speed = 6.0
+		#Attack damage contributed by the material, added to attack_damage below.
+		#Range: 0.0 ~ 10000.0
+		attack_damage_bonus = 496.0
+		#Harvest tier: 0 wood, 1 stone, 2 iron, 3 diamond, 4 netherite and above.
+		#Range: 0 ~ 10
+		mining_level = 2
+		#How well it takes enchantments at the table.
+		#Range: 0 ~ 100
+		enchantment_value = 50
+		#Attack damage contributed by the item itself.
+		#Range: -1000.0 ~ 10000.0
+		attack_damage = 3.0
+		#Added to the player's base attack speed of 4.
+		#Must stay above -4: at exactly -4 the attack speed would reach zero and
+		#the attack cooldown would never finish.
+		#Range: -3.9 ~ 100.0
+		attack_speed = 11.0
+
+	[tools.pickaxe]
+		#Total uses before the tool breaks.
+		#Range: > 1
+		durability = 3000
+		#How fast it breaks the blocks it is meant for.
+		#Range: 0.0 ~ 10000.0
+		mining_speed = 200.0
+		#Attack damage contributed by the material, added to attack_damage below.
+		#Range: 0.0 ~ 10000.0
+		attack_damage_bonus = 299.0
+		#Harvest tier: 0 wood, 1 stone, 2 iron, 3 diamond, 4 netherite and above.
+		#Range: 0 ~ 10
+		mining_level = 4
+		#How well it takes enchantments at the table.
+		#Range: 0 ~ 100
+		enchantment_value = 50
+		#Attack damage contributed by the item itself.
+		#Range: -1000.0 ~ 10000.0
+		attack_damage = 0.0
+		#Added to the player's base attack speed of 4.
+		#Must stay above -4: at exactly -4 the attack speed would reach zero and
+		#the attack cooldown would never finish.
+		#Range: -3.9 ~ 100.0
+		attack_speed = -3.0
+
+	[tools.axe]
+		#Total uses before the tool breaks.
+		#Range: > 1
+		durability = 3000
+		#How fast it breaks the blocks it is meant for.
+		#Range: 0.0 ~ 10000.0
+		mining_speed = 200.0
+		#Attack damage contributed by the material, added to attack_damage below.
+		#Range: 0.0 ~ 10000.0
+		attack_damage_bonus = 299.0
+		#Harvest tier: 0 wood, 1 stone, 2 iron, 3 diamond, 4 netherite and above.
+		#Range: 0 ~ 10
+		mining_level = 4
+		#How well it takes enchantments at the table.
+		#Range: 0 ~ 100
+		enchantment_value = 50
+		#Attack damage contributed by the item itself.
+		#Range: -1000.0 ~ 10000.0
+		attack_damage = 0.0
+		#Added to the player's base attack speed of 4.
+		#Must stay above -4: at exactly -4 the attack speed would reach zero and
+		#the attack cooldown would never finish.
+		#Range: -3.9 ~ 100.0
+		attack_speed = -3.0
+
+	[tools.shovel]
+		#Total uses before the tool breaks.
+		#Range: > 1
+		durability = 3000
+		#How fast it breaks the blocks it is meant for.
+		#Range: 0.0 ~ 10000.0
+		mining_speed = 200.0
+		#Attack damage contributed by the material, added to attack_damage below.
+		#Range: 0.0 ~ 10000.0
+		attack_damage_bonus = 299.0
+		#Harvest tier: 0 wood, 1 stone, 2 iron, 3 diamond, 4 netherite and above.
+		#Range: 0 ~ 10
+		mining_level = 4
+		#How well it takes enchantments at the table.
+		#Range: 0 ~ 100
+		enchantment_value = 50
+		#Attack damage contributed by the item itself.
+		#Range: -1000.0 ~ 10000.0
+		attack_damage = 0.0
+		#Added to the player's base attack speed of 4.
+		#Must stay above -4: at exactly -4 the attack speed would reach zero and
+		#the attack cooldown would never finish.
+		#Range: -3.9 ~ 100.0
+		attack_speed = -3.0
+
+	[tools.hoe]
+		#Total uses before the tool breaks.
+		#Range: > 1
+		durability = 3000
+		#How fast it breaks the blocks it is meant for.
+		#Range: 0.0 ~ 10000.0
+		mining_speed = 200.0
+		#Attack damage contributed by the material, added to attack_damage below.
+		#Range: 0.0 ~ 10000.0
+		attack_damage_bonus = 299.0
+		#Harvest tier: 0 wood, 1 stone, 2 iron, 3 diamond, 4 netherite and above.
+		#Range: 0 ~ 10
+		mining_level = 4
+		#How well it takes enchantments at the table.
+		#Range: 0 ~ 100
+		enchantment_value = 50
+		#Attack damage contributed by the item itself.
+		#Range: -1000.0 ~ 10000.0
+		attack_damage = 0.0
+		#Added to the player's base attack speed of 4.
+		#Must stay above -4: at exactly -4 the attack speed would reach zero and
+		#the attack cooldown would never finish.
+		#Range: -3.9 ~ 100.0
+		attack_speed = -3.0
+
+	[tools.paxel]
+		#Total uses before the tool breaks.
+		#Range: > 1
+		durability = 3000
+		#How fast it breaks the blocks it is meant for.
+		#Range: 0.0 ~ 10000.0
+		mining_speed = 200.0
+		#Attack damage contributed by the material, added to attack_damage below.
+		#Range: 0.0 ~ 10000.0
+		attack_damage_bonus = 449.0
+		#Harvest tier: 0 wood, 1 stone, 2 iron, 3 diamond, 4 netherite and above.
+		#Range: 0 ~ 10
+		mining_level = 4
+		#How well it takes enchantments at the table.
+		#Range: 0 ~ 100
+		enchantment_value = 50
+		#Attack damage contributed by the item itself.
+		#Range: -1000.0 ~ 10000.0
+		attack_damage = 0.0
+		#Added to the player's base attack speed of 4.
+		#Must stay above -4: at exactly -4 the attack speed would reach zero and
+		#the attack cooldown would never finish.
+		#Range: -3.9 ~ 100.0
+		attack_speed = -1.0
+
+#Armour stats. Changes apply as soon as the file is saved.
+[armor]
+	#Armour points from the helmet.
+	#Range: 0 ~ 10000
+	helmet_defense = 300
+	#Armour points from the chestplate.
+	#Range: 0 ~ 10000
+	chestplate_defense = 550
+	#Armour points from the leggings.
+	#Range: 0 ~ 10000
+	leggings_defense = 450
+	#Armour points from the boots.
+	#Range: 0 ~ 10000
+	boots_defense = 150
+	#Armour toughness, per piece.
+	#Range: 0.0 ~ 10000.0
+	toughness = 10.0
+	#Knockback resistance per piece, as a fraction. 1 is full immunity.
+	#Range: 0.0 ~ 1.0
+	knockback_resistance = 1.0
+	#How well the armour takes enchantments at the table.
+	#Range: 0 ~ 100
+	enchantment_value = 50
+	#Multiplies vanilla's per-slot durability factors (13 boots, 15 leggings,
+	#16 chestplate, 11 helmet) to get each piece's durability.
+	#Range: 1 ~ 10000
+	durability_multiplier = 15
+	#Fraction of magic damage absorbed by a full set, split evenly across the
+	#pieces, so each one gives a quarter of this. Which damage counts as magic is
+	#the damage type tag mekamod:is_magic, editable by datapack.
+	#Range: 0.0 ~ 1.0
+	magic_resistance = 0.75
+
+#Meka Relic. The kill total lives on the item, not on the player,
+#so handing the relic over hands the progress over with it.
+[relic]
+	#Kill points at which the relic gives its full health bonus.
+	#Points past this are still kept on the item, so lowering this and
+	#raising it again does not lose progress.
+	#Range: 0.01 ~ 1000000.0
+	max_kill_points = 1000.0
+	#Health the relic adds once max_kill_points is reached, in half hearts,
+	#the same unit as the vanilla max health of 20. The bonus grows with the
+	#kill total: each point is worth max_health_bonus / max_kill_points.
+	#Range: 0.0 ~ 1000.0
+	max_health_bonus = 100.0
+	#Kill points for killing a player.
+	#Range: 0.0 ~ 1000.0
+	player_kill_value = 1.0
+	#Kill points for killing anything else.
+	#Range: 0.0 ~ 1000.0
+	mob_kill_value = 0.25
+
+#Ender IO integration. Ignored when Ender IO is not installed.
+[enderio]
+	#Capacitor base multiplier. Ender IO's own scale is 1 basic, 2 double layer, 3 octadic.
+	#Range: 0.0 ~ 1000.0
+	capacitor_base = 6.0
+

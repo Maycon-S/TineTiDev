@@ -5,12 +5,6 @@
     },
     "done": true
   },
-  "apotheosis:give_book": {
-    "criteria": {
-      "tick": "2026-11-15 20:17:03 -0300"
-    },
-    "done": true
-  },
   "minecraft:adventure/adventuring_time": {
     "criteria": {
       "minecraft:beach": "2026-11-15 20:17:11 -0300",
@@ -24,24 +18,6 @@
   "minecraft:adventure/root": {
     "criteria": {
       "killed_something": "2026-11-15 20:18:28 -0300"
-    },
-    "done": true
-  },
-  "apotheosis:affix/root": {
-    "criteria": {
-      "sword": "2026-11-15 20:18:42 -0300"
-    },
-    "done": true
-  },
-  "apotheosis:affix/random": {
-    "criteria": {
-      "sword": "2026-11-15 20:18:42 -0300"
-    },
-    "done": true
-  },
-  "apotheosis:affix/rare": {
-    "criteria": {
-      "sword": "2026-11-15 20:18:42 -0300"
     },
     "done": true
   },
@@ -75,12 +51,6 @@
     },
     "done": true
   },
-  "confluence:recipes/shaped/arrow": {
-    "criteria": {
-      "has_tag_wool": "2026-11-15 20:19:48 -0300"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/white_carpet": {
     "criteria": {
       "has_white_wool": "2026-11-15 20:19:48 -0300"
@@ -93,63 +63,9 @@
     },
     "done": true
   },
-  "confluence:recipes/shapeless/string": {
-    "criteria": {
-      "has_tag_wool": "2026-11-15 20:19:48 -0300"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/white_bed": {
     "criteria": {
       "has_white_wool": "2026-11-15 20:19:48 -0300"
-    },
-    "done": true
-  },
-  "confluence:recipes/shapeless/sticky_grenade": {
-    "criteria": {
-      "has_gel": "2026-11-15 20:39:44 -0300"
-    },
-    "done": true
-  },
-  "confluence:recipes/shapeless/torch_from_gel": {
-    "criteria": {
-      "has_gel": "2026-11-15 20:39:44 -0300"
-    },
-    "done": true
-  },
-  "confluence:recipes/shapeless/sticky_dynamite": {
-    "criteria": {
-      "has_gel": "2026-11-15 20:39:44 -0300"
-    },
-    "done": true
-  },
-  "confluence:recipes/shapeless/raw_asphalt": {
-    "criteria": {
-      "has_gel": "2026-11-15 20:39:44 -0300"
-    },
-    "done": true
-  },
-  "confluence:recipes/shapeless/sticky_bomb": {
-    "criteria": {
-      "has_gel": "2026-11-15 20:39:44 -0300"
-    },
-    "done": true
-  },
-  "confluence:recipes/shapeless/sticky_dirt_bomb": {
-    "criteria": {
-      "has_gel": "2026-11-15 20:39:44 -0300"
-    },
-    "done": true
-  },
-  "confluence:achievements/matching_attire": {
-    "criteria": {
-      "never": "2026-11-15 20:40:19 -0300"
-    },
-    "done": true
-  },
-  "confluence:achievements/new_world": {
-    "criteria": {
-      "requirement": "2026-11-15 20:40:24 -0300"
     },
     "done": true
   },
@@ -159,27 +75,39 @@
     },
     "done": true
   },
-  "confluence:recipes/shapeless/copper_coin": {
+  "minecraft:recipes/misc/gold_nugget_from_smelting": {
     "criteria": {
-      "has_silver_coin": "2026-11-15 21:04:17 -0300"
+      "has_golden_sword": "2026-11-29 21:58:03 -0300"
     },
     "done": true
   },
-  "apotheosis:spawner/capturing": {
+  "minecraft:recipes/misc/gold_ingot_from_nuggets": {
     "criteria": {
-      "egg": "2026-11-16 20:28:52 -0300"
+      "has_gold_nugget": "2026-11-29 21:58:17 -0300"
     },
     "done": true
   },
-  "confluence:achievements/you_can_do_it": {
+  "minecraft:recipes/misc/gold_nugget_from_blasting": {
     "criteria": {
-      "never": "2026-11-16 20:36:14 -0300"
+      "has_golden_sword": "2026-11-29 21:58:03 -0300"
     },
     "done": true
   },
-  "confluence:achievements/prismancer": {
+  "minecraft:recipes/brewing/golden_carrot": {
     "criteria": {
-      "requirement": "2026-11-20 22:46:14 -0300"
+      "has_gold_nugget": "2026-11-29 21:58:17 -0300"
+    },
+    "done": true
+  },
+  "minecraft:adventure/kill_all_mobs": {
+    "criteria": {
+      "minecraft:zombified_piglin": "2026-11-29 21:58:02 -0300"
+    },
+    "done": false
+  },
+  "minecraft:adventure/kill_a_mob": {
+    "criteria": {
+      "minecraft:zombified_piglin": "2026-11-29 21:58:02 -0300"
     },
     "done": true
   },
